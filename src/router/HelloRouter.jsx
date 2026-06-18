@@ -1,5 +1,5 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import TmdbMain from "../components/tmdb/TMDBMain";
+import TmdbMain from "../components/tmdb/TmdbMain";
 import TodoMain from "../components/todo/TodoMain";
 import ArticleMain from "../components/articles/ArticleMain";
 import { MainLayout } from "../components/layout/MainLayout";
